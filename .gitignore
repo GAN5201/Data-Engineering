@@ -1,0 +1,9 @@
+.env
+config/.env
+*.env.local
+__pycache__/
+*.pyc
+
+data/
+*.zip
+
